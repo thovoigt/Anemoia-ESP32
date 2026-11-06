@@ -5,6 +5,7 @@
 #define READ_PALETTE(x) palette_table[((x) & 0x1F) ^ (((x) & 0x13) == 0x10 ? 0x10 : 0x00)]
 DMA_ATTR uint16_t Ppu2C02::display_buffer[SCANLINE_SIZE * SCANLINES_PER_BUFFER];
 constexpr uint8_t Ppu2C02::palette_mirror[32];
+constexpr uint16_t Ppu2C02::palette_NTSC565[8][64];
 
 Ppu2C02::Ppu2C02()
 {
