@@ -5,7 +5,7 @@
 #include <TFT_eSPI.h>
 #include <stdio.h>
 #include <stdint.h>
-#include "config.h"
+#include "../config.h"
 #include "cartridge.h"
 #include "cpu6502.h"
 #include "ppu2C02.h"
