@@ -4,7 +4,7 @@
 #include <Arduino.h>
 #include <cstdint>
 
-#include "config.h"
+#include "../config.h"
 #include "driver/i2s.h"
 
 #define AUDIO_BUFFER_SIZE 128
